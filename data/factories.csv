@@ -1,0 +1,6 @@
+factory,region,lat,lon,capacity,inbound_cost_per_unit_km
+Factory_01,East,29.6609,121.99279,57250,0.00854
+Factory_02,East,31.77131,119.56659,51100,0.00687
+Factory_03,South,20.0314,111.1211,51350,0.00614
+Factory_04,Central,30.09016,119.3368,53850,0.0069
+Factory_05,West,27.97349,105.23005,54300,0.00881

@@ -1,0 +1,4 @@
+scenario,total_cost,open_dcs,avg_delivery_km,cities_over_300km,avg_dc_utilization,comparison
+Nearest-feasible baseline,21065990.32825853,16,327.6168005495045,44,0.915333960458939,Reference baseline
+Optimized,17168010.048531365,14,299.5337081907246,37,0.9883333333333333,18.50% lower cost than baseline
+"Optimized, demand +25%",23238026.99984267,18,362.62761687887735,42,0.9761388587284353,35.36% higher cost than base optimized
