@@ -1,0 +1,19 @@
+SMALL-CASE VALIDATION
+
+Known hand case:
+- 1 factory, capacity 30
+- 2 candidate DCs: A and B
+- Each DC capacity = 20
+- Each DC fixed cost = $50
+- 3 cities, each demand = 10
+- Transportation and handling costs = $0
+
+Reasoning:
+Total demand = 30. A single DC can carry only 20, so both DCs must open.
+Known optimum = $50 + $50 = $100.
+
+Solver output:
+Expected hand solution: $100.00
+App model solution:      $100.00
+Open DCs: A, B
+VALIDATION PASS
